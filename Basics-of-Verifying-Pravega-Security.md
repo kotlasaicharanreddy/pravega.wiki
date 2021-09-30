@@ -32,6 +32,7 @@ The goal of this test is to verify TLS and auth in Pravega standalone mode clust
 
    # Enable and configure TLS: 
    singlenode.security.tls.enable=true
+   singlenode.security.tls.protocolVersion=TLSv1.2,TLSv1.3
    singlenode.security.tls.privateKey.location=../config/server-key.key
    singlenode.security.tls.certificate.location=../config/server-cert.crt
    singlenode.security.tls.keyStore.location=../config/server.keystore.jks
@@ -145,6 +146,7 @@ controller:
       -Dlog.level="DEBUG"
       -Dcontroller.service.port=9090
       -Dcontroller.auth.tlsEnabled=true
+      -controller.security.tls.protocolVersion=TLSv1.2,TLSv1.3
       -Dcontroller.auth.tlsCertFile="/pki/server-cert.crt"
       -Dcontroller.auth.tlsTrustStore="/pki/ca-cert.crt"
       -Dcontroller.auth.tlsKeyFile="/pki/server-key.key"
@@ -185,12 +187,15 @@ segmentstore:
     JAVA_OPTS: |
       -Dlog.level="DEBUG"
       -Dpravegaservice.enableTls=true
+      -Dpravegaservice.security.tls.protocolVersion=TLSv1.2,TLSv1.3
       -Dpravegaservice.enableTlsReload=false
       -Dpravegaservice.certFile="/pki/server-cert.crt"
       -Dpravegaservice.keyFile="/pki/server-key.key"
       -Dpravegaservice.secureZK=false
       -Dpravegaservice.zkTrustStore="/pki/zk.truststore.jks"
       -Dpravegaservice.zkTrustStorePasswordPath="/pki/zk.truststore.jks.password"
+      -Dpravegaservice.security.tls.server.keyStore.location="/pki/server.keystore.jks"
+      -Dpravegaservice.security.tls.server.keyStore.pwd.location="/pki/server.keystore.jks.passwd"
       -DautoScale.tlsEnabled=true
       -DautoScale.tlsCertFile="/pki/server-cert.crt"
       -DautoScale.validateHostName=false
