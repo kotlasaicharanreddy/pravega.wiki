@@ -9,14 +9,14 @@
 Say, there is a new Pravega release candidate (RC) build and you want to quickly verify that Pravega security is working. This document lists some of the tests you should run. 
 
 Note: 
-* We are assuming the branch/tag being tested is `v0.6.1-rc6`. Replace it with the appropriate version when running the commands mentioned in these tests when you run them against another branch. 
+* We are assuming the branch/tag being tested is `v0.10.1-rc0`. Replace it with the appropriate version when running the commands mentioned in these tests when you run them against another branch. 
 * These tests don't verify all the Security features of Pravega, but rather verify Pravega securiy at a "sanity" level only. 
 
 ## Test #1: Verify security in Pravega standalone mode cluster 
 
 The goal of this test is to verify TLS and auth in Pravega standalone mode cluster. In this example, we run Pravega from the source code, but you can also use the release distribution. 
 
-1. Clone the repo. `$ git clone -b v0.6.1-rc6 https://github.com/pravega/pravega.git`
+1. Clone the repo. `$ git clone -b v0.10.1-rc0 https://github.com/pravega/pravega.git`
 
 2. Change directory to pravega. `$ cd pravega`
 
@@ -63,7 +63,7 @@ The goal of this test is to verify TLS and auth in Pravega standalone mode clust
 
 1. Build pravega/pravega and pravega/bookkeeper Docker images locally from source code. 
    ```
-   $ git clone -b v0.6.1-rc6 https://github.com/pravega/pravega.git
+   $ git clone -b v0.10.1-rc0 https://github.com/pravega/pravega.git
    
    $ cd pravega
 
