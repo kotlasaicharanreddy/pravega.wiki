@@ -264,19 +264,19 @@ Note:
 
    `/path/to/pravega $./gradlew install`
 
-2. Note the Pravega client version. `$ ls -lrt ~/.m2/repository/io/pravega/pravega-client`. Say, the most recent version built from the last step is `0.6.1`. 
+2. Note the Pravega client version. `$ ls -lrt ~/.m2/repository/io/pravega/pravega-client`. Say, the most recent version built from the last step is `0.9.0`. 
 
 3. Clone the Pravega samples repo. 
 
-   Note: We are using the branch `r0.6` here as the server is of a similar branch. Replace it with an appropriate version, depending on the version you are trying to verify. 
+   Note: We are using the branch `r0.9` here as the server is of a similar branch. Replace it with an appropriate version, depending on the version you are trying to verify. 
 
    ```
-   $ git clone -b r0.6 https://github.com/pravega/pravega-samples.git
+   $ git clone -b r0.9 https://github.com/pravega/pravega-samples.git
    ```
 
 4. Change directory: `$ cd pravega-samples`
 
-5. Modify the `pravegaVersion` in `gradle.properties`. (We noted version `0.6.1` in the current version, earlier in this document.)
+5. Modify the `pravegaVersion` in `gradle.properties`. (We noted version `0.10.1` in the current version, earlier in this document.)
 
 6. Build Pravega samples. 
    ```
