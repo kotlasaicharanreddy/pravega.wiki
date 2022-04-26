@@ -81,7 +81,7 @@ The goal of this test is to verify TLS and auth in Pravega standalone mode clust
 version: "3"
 services:
 zookeeper:
-  image: zookeeper:3.5.5
+  image: zookeeper:3.6.3
   ports:
     - "2181:2181"
 
